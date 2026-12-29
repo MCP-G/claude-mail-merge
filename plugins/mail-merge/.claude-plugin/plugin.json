@@ -1,0 +1,9 @@
+{
+  "name": "mail-merge",
+  "version": "1.0.0",
+  "description": "Clean a contact list and send one personal email each from your own Gmail, with opt-outs, a test first, and no double sends.",
+  "author": { "name": "MCP-G" },
+  "repository": "https://github.com/MCP-G/claude-mail-merge",
+  "license": "MIT",
+  "keywords": ["mail-merge", "gmail", "google-sheets", "apps-script", "pecr"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "claude-mail-merge",
+  "description": "A careful mail merge from your own Gmail, with consent and opt-outs built in.",
+  "owner": { "name": "MCP-G" },
+  "plugins": [
+    {
+      "name": "mail-merge",
+      "source": "./plugins/mail-merge",
+      "description": "Clean a contact list and send one personal email each from your own Gmail, with opt-outs, a test first, and no double sends."
+    }
+  ]
+}

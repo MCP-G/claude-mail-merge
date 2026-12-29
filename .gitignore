@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+# Contact lists never belong in git.
+*.csv
+*.xlsx
+*.numbers
+!examples/*.csv
